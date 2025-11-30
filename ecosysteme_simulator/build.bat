@@ -1,0 +1,1 @@
+clang++ ./include/core/GameEngine.cpp ./src/core/Ecosysteme.cpp ./src/core/Entity.cpp ./src/Graphics/Window.cpp ./src/Main.cpp -o ecosysteme -std-c++23 -IC:/msys64/ucrt64/lib -lSDL3
